@@ -1,0 +1,9 @@
+#Variables
+import random
+caracteres = "ijiHSCBHUBW8Y448029-29-4I0972611NIBAHUVGYVCGAVSFUmjkhhqertyuipjhgkjhgahbxnmzc,vbn/'/,[;]'/,'.';][-=UIGRSWWAERTY`21326354678P[[P'LJHT567R87YIHUKJNJKL]]]"
+peticion = int(input("Ingresa la longitud de la cotraseña:"))
+contraseña = ""
+for i in range(peticion):
+    contraseña += random.choice(caracteres)
+
+print(contraseña)
